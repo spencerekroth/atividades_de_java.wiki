@@ -1,13 +1,14 @@
 Welcome to the atividades_de_java wiki!
 'dear' Guys will post here my java activity resolutions.
 I hope you enjoy!
-create a new project in go in java:
+ -- >>create a new project in IDE NETBEANSgo in java:
 
 Bem-vindos ao wiki atividade_de_java! 
 Pessoal vou postar aqui minhas resoluções de atividade java.
 espero que aproveitem!
-crio um novo projeto no ide em java:
-//posto de gasolina om desconto na bomba
+ -- >>crio um novo projeto no ide Netbeans em java:
+
+//posto de gasolina com desconto na bomba
 package postogas1;
     import javax.swing.JOptionPane;
 public class Postogas1 {
@@ -18,8 +19,8 @@ public class Postogas1 {
         String entrada;
         entrada = JOptionPane.showInputDialog("Escolha o combustível (A para Álcool e G para Gasolina): ");// vai solicitar a ou g para combustivel indicando 
         combustivel = entrada.charAt(0);
-/* LAÇO PARA DIGITAÇÃO CORRETA DOS TIPOS DE COMBUSTÍVEIS A e G*/
-        while (combustivel != 'A' && combustivel != 'G'/*  *TENTEI ADICIONAR O 'A' e o 'G' MINÚSCULO MAS NÃO DEU CERTO * */){ 
+// LAÇO PARA DIGITAÇÃO CORRETA DOS TIPOS DE COMBUSTÍVEIS A e G *TENTEI ADICIONAR O 'A' e o 'G' MINÚSCULO MAS NÃO DEU CERTO 
+        while (combustivel != 'A' && combustivel != 'G' ){ 
                 JOptionPane.showMessageDialog(null, "DIGITE UMA OPÇÃO VALIDA [A]para Álcool [G]para Gasolina ");
                 entrada = JOptionPane.showInputDialog("Escolha o combustível (A para Álcool e G para Gasolina): ");
                 combustivel = entrada.charAt(0);
@@ -29,15 +30,13 @@ public class Postogas1 {
         preco = Double.parseDouble(entrada);
         entrada = JOptionPane.showInputDialog ("Litros:");
         litro = Double.parseDouble(entrada);   
-       
-        
-        switch(combustivel) {
+       switch(combustivel) {
     case  'A' : // SE ESCOLHE MENOS DE 20 LITROS
         if (litro <= 20){
             total = preco * litro;
             desconto = (3 * total) / 100; 
             precofinal = total - desconto;
-            JOptionPane.showMessageDialog(null, "Total: R$" +total+ "\n com desconto: R$" +precofinal+ "\n seu desconto foi de: R$" + desconto);
+            JOptionPane.showMessageDialog(null, "Total: R$" + total + "\n com desconto: R$" + precofinal + "\n seu desconto foi de: R$" + desconto);
                 }
                 else if(litro > 20){ SE ESCOLHE MAIS DE 20 LITROS
                 total = (preco * litro);
@@ -64,7 +63,7 @@ JOptionPane.showMessageDialog(null, "Total: R$" +total+ "\n com desconto: R$" +p
     }//main
 }//class
 //fim posto de gasolina
- 
+
 // juros em parcelamento até 10 x em 3 sem juros
 package u2atv3exe1;
 import java.util.Scanner;
@@ -102,19 +101,11 @@ while (parcela != 1 && parcela >= 11/*se a parcela for diferente de 1 à 10 ele 
     }//main
 }//class
 // Fim loja parcelamentos até.. sem juros /acima com juros
-
-// vetores número máximo
+ // vetores número máximo
 package atvextmaior;
 import java.util.Scanner;
-/**
- *
- * @author Spencer
- */
+/** * * @author Spencer  */
 public class Atvextmaior {
-
-    /**
-     * @param args the command line arguments
-     */
     public static void main(String[] args) {
         // TODO code application logic here
       int razao =1, qtde =1, max, max2 = 0, novo;
@@ -201,6 +192,7 @@ public class U2atvapvetores4 {
     return (numeros % 2 == 0);   
     }         
 }//class
+// impar e par
 package u2atvapvetores4;
 public class U2atvapvetores4 {
     public static void main(String[] args) {
