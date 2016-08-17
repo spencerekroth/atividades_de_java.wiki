@@ -9,59 +9,63 @@ espero que aproveitem!
  -- >>crio um novo projeto no ide Netbeans em java:
 
 //posto de gasolina com desconto na bomba
-package postogas1;
-    import javax.swing.JOptionPane;
-public class Postogas1 {
+/* des-construido po Spencer Ekroth spencer.mc.ekroth@gmail.com */
+package u2atv2exe4;
+import java.util.Scanner;
+public class U2atv2exe4 {
     public static void main(String[] args) {
-        // declaração das variaveis combustivel, litro, preco, desconto e precofinal.
-        char combustivel;
-        double litro, total=0.000, preco=0.000, desconto, precofinal=0.000;
-        String entrada;
-        entrada = JOptionPane.showInputDialog("Escolha o combustível (A para Álcool e G para Gasolina): ");// vai solicitar a ou g para combustivel indicando 
-        combustivel = entrada.charAt(0);
-// LAÇO PARA DIGITAÇÃO CORRETA DOS TIPOS DE COMBUSTÍVEIS A e G *TENTEI ADICIONAR O 'A' e o 'G' MINÚSCULO MAS NÃO DEU CERTO 
-        while (combustivel != 'A' && combustivel != 'G' ){ 
-                JOptionPane.showMessageDialog(null, "DIGITE UMA OPÇÃO VALIDA [A]para Álcool [G]para Gasolina ");
-                entrada = JOptionPane.showInputDialog("Escolha o combustível (A para Álcool e G para Gasolina): ");
-                combustivel = entrada.charAt(0);
-                JOptionPane.showMessageDialog(null, "Seu combustivel escolhido=" + combustivel);
+    float preco, litro, desconto, precofinal, total;
+    char combo;
+    Scanner entrada = new Scanner(System.in);
+    //Escrevendo 
+        System.out.println("Seu Combustivel: "); 
+        System.out.print("[A] Para Álcool ou [G] Para Gasolina -> "); 
+    combo = entrada.next().toUpperCase().charAt(0); 
+    //Enquando a opção for inválida continua no laço 
+    while(combo != 'A' && combo != 'G'){ 
+        System.out.print("DIGITE UMA OPÇÃO VALIDA: "); 
+    combo = entrada.next().toUpperCase().charAt(0);
+        System.out.print("\nSua Opcao: " + combo + "\n ");
     }
-        entrada = JOptionPane.showInputDialog ("Preço por Litro:");
-        preco = Double.parseDouble(entrada);
-        entrada = JOptionPane.showInputDialog ("Litros:");
-        litro = Double.parseDouble(entrada);   
-       switch(combustivel) {
-    case  'A' : // SE ESCOLHE MENOS DE 20 LITROS
+    // inserindo preco e quantidade
+        System.out.println("Digite preço do combustivel: (R$ 2,45) ");
+    preco = entrada.nextFloat();
+        System.out.println("Digite a quantidade de litros: ");
+    litro = entrada.nextFloat();
+
+switch(combo) {
+    case 'A' : case 'a':
         if (litro <= 20){
             total = preco * litro;
             desconto = (3 * total) / 100; 
             precofinal = total - desconto;
-            JOptionPane.showMessageDialog(null, "Total: R$" + total + "\n com desconto: R$" + precofinal + "\n seu desconto foi de: R$" + desconto);
+            System.out.println("Sua Opcao: " + combo + "\n Total:  R$" +total+ "\ncom desconto de 3% R$" + precofinal + "\n seu desconto foi de: R$" + desconto);
                 }
-                else if(litro > 20){ SE ESCOLHE MAIS DE 20 LITROS
+                else if(litro > 20){ 
                 total = (preco * litro);
                 desconto = (5 * total) / 100; 
                 precofinal = (total - desconto) ;
-JOptionPane.showMessageDialog(null, "Total: R$" +total+ "\n com desconto: R$" +precofinal+ "\n seu desconto foi de: R$" + desconto);                
-            }          
+                System.out.println( "Sua Opcao: " + combo +"\n Total: R$" + total + "\ncom desconto de 5% R$" + precofinal + "\n seu desconto foi de: R$" + desconto);
+                }          
             break;
-    case 'G': //para gasolina SE ESCOLHE MENOS DE 20 LITROS
-            if (litro <= 20){
-            total = preco * litro;
-            desconto = (4 * total) / 100; 
-            precofinal = total - desconto;
-        JOptionPane.showMessageDialog(null, "Total: R$" +total+ "\n com desconto: R$" +precofinal+ "\n seu desconto foi de: R$" + desconto);    
+    case 'G' : case 'g'://para gasolina
+        if (litro <= 20){
+        total = preco * litro;
+        desconto = (4 * total) / 100; 
+        precofinal = total - desconto;
+        System.out.println("Sua Opcao: " + combo + "\n Total: R$" +total+ "\ncom desconto de 4% R$" + precofinal + "\nseu desconto foi de: R$" + desconto);
                 }
-                else if(litro > 20){ // SE ESCOLHE MAIS DE 20 LITROS
+                else if(litro > 20){ 
                 total = preco * litro;
                 desconto =  (6 * total) / 100 ;
                 precofinal = total - desconto;
-JOptionPane.showMessageDialog(null, "Total: R$" +total+ "\n com desconto: R$" +precofinal+ "\n seu desconto foi de: R$" + desconto);        
-            }     
+                System.out.println("Sua Opcao: " + combo +"\n Total: R$ " + total + "\ncom desconto de 6% R$" + precofinal + "\nseu desconto foi de: R$" + desconto);
+                }     
             break;
         }//switch
-    }//main
-}//class
+    } //main
+}//  class
+
 //fim posto de gasolina
 
 // juros em parcelamento até 10 x em 3 sem juros
