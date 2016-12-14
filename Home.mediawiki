@@ -66,41 +66,42 @@ espero que aproveitem!
        } //main
      }//  class
 
-     //fim posto de gasolina
+//fim posto de gasolina
 
 // juros em parcelamento até 10 x em 3 sem juros
+ 
     package u2atv3exe1;
     import java.util.Scanner;
-    /**  @author Spencer  */
+/**  @author Spencer  */
     public class U2atv3exe1 {
     public static void main(String[] args) {
-        String nome;
-        //int  valor, resultado, total, parcela, result;
-        double valor, resultado, total, parcela, result;
-        Scanner input = new Scanner(System.in);
-        // cliente, valor e parcelas ate 3x sem juros , 4 x 1,99% sobre o valor da parcela no max 10 parcela 
-         System.out.println("Digite o nome do cliente:"); // nome do cliente
-         nome = input.nextLine();
-        System.out.println("Valor da Compra para parcelamento R$: "); // valor da compra que será dividido
-        valor = input.nextDouble();
-        System.out.println("Escolha a opção de parcelamento (até 10x):");
-        parcela = input.nextDouble();
+    String nome;
+//int  valor, resultado, total, parcela, result; <- declaração errada int
+    double valor, resultado, total, parcela, result;
+    Scanner input = new Scanner(System.in);
+// cliente, valor e parcelas ate 3x sem juros , 4 x 1,99% sobre o valor da parcela no max 10 parcela 
+    System.out.println("Digite o nome do cliente:"); // nome do cliente
+    nome = input.nextLine();
+    System.out.println("Valor da Compra para parcelamento R$: "); // valor da compra que será dividido
+    valor = input.nextDouble();
+    System.out.println("Escolha a opção de parcelamento (até 10x):");
+    parcela = input.nextDouble();
     while (parcela != 1 && parcela >= 11/*se a parcela for diferente de 1 à 10 ele não aceita */){ 
-            System.out.println("DIGITE UMA OPÇÃO VALIDA ENTRE [1]para minimo e [10]para máximo");
-            System.out.println("Escolha a opção de parcelamento (até 10x):");//persiste no loop ate decidir entre 1 e     10
-        parcela = input.nextDouble();
-            System.out.println("Seu parcelamento escolhido: " + parcela);
-        }
- if(parcela > 3 /* quando a parcela for maior que 3 será acrescido 1,99% de juros na parcela */){
-        result = valor / parcela;
-        total = (1.99 * result ) / 100;
-        resultado = total + result;
-        System.out.println("Nome: "+ nome + "\n valor: " + valor + "\n parcela: " + parcela + "\n total " + result + "\n Total parcelado (c/ juros): : " + resultado );
-        } 
-        if(parcela <= 3 /* sendo o parcelamento inferior a 3 não será acrescido juros */)
-            {
-            result = valor / parcela;    
-            System.out.println("Nome: "+ nome + "\n Valor da sua compra: " + valor + "\n Voce vai pagar em " + parcela + " parcela(s) (s/ juros) de: " + result );
+    System.out.println("DIGITE UMA OPÇÃO VALIDA ENTRE [1]para minimo e [10]para máximo");
+    System.out.println("Escolha a opção de parcelamento (até 10x):");//persiste no loop ate decidir entre 1 e     10
+    parcela = input.nextDouble();
+    System.out.println("Seu parcelamento escolhido: " + parcela);
+    }
+    if(parcela > 3 /* quando a parcela for maior que 3 será acrescido 1,99% de juros na parcela */){
+    result = valor / parcela;
+    total = (1.99 * result ) / 100;
+    resultado = total + result;
+    System.out.println("Nome: "+ nome + "\n valor: " + valor + "\n parcela: " + parcela + "\n total " + result + "\n       Total parcelado (c/ juros): : " + resultado );
+    } 
+    if(parcela <= 3 /* sendo o parcelamento inferior a 3 não será acrescido juros */)
+    {
+    result = valor / parcela;    
+    System.out.println("Nome: "+ nome + "\n Valor da sua compra: " + valor + "\n Voce vai pagar em " + parcela + " parcela(s) (s/ juros) de: " + result );
             }
         }//main
     }//class
@@ -225,3 +226,41 @@ espero que aproveitem!
 
  CASO QUEIRAM MELHORAR FIQUEM A VONTADE, PORÉM ESSES SÃO ALGUNS DOS EXERCÍCIOS PARA O SEGUNDO TERMO U2 N2 DA UNP.
 spencer.mc.ekroth@gmail.com -->> ..para seus comentários e colaborações, abraços!
+
+package u2atv3exe1;
+    import java.util.Scanner;
+    /**  @author Spencer  */
+    public class U2atv3exe1 {
+    public static void main(String[] args) {
+    String nome;
+    //int  valor, resultado, total, parcela, result;
+    double valor, resultado, total, parcela, result;
+    Scanner input = new Scanner(System.in);
+    // cliente, valor e parcelas ate 3x sem juros , 4 x 1,99% sobre o valor da parcela no max 10 parcela 
+    System.out.println("Digite o nome do cliente:"); // nome do cliente
+    nome = input.nextLine();
+    System.out.println("Valor da Compra para parcelamento R$: "); // valor da compra que será dividido
+    valor = input.nextDouble();
+    System.out.println("Escolha a opção de parcelamento (até 10x):");
+    parcela = input.nextDouble();
+    while (parcela != 1 && parcela >= 11/*se a parcela for diferente de 1 à 10 ele não aceita */){ 
+    System.out.println("DIGITE UMA OPÇÃO VALIDA ENTRE [1]para minimo e [10]para máximo");
+    System.out.println("Escolha a opção de parcelamento (até 10x):");//persiste no loop ate decidir entre 1 e     10
+    parcela = input.nextDouble();
+    System.out.println("Seu parcelamento escolhido: " + parcela);
+    }
+    if(parcela > 3 /* quando a parcela for maior que 3 será acrescido 1,99% de juros na parcela */){
+    result = valor / parcela;
+    total = (1.99 * result ) / 100;
+    resultado = total + result;
+    System.out.println("Nome: "+ nome + "\n valor: " + valor + "\n parcela: " + parcela + "\n total " + result + "\n  Total parcelado (c/ juros): : " + resultado );
+        } 
+        if(parcela <= 3 /* sendo o parcelamento inferior a 3 não será acrescido juros */)
+            {
+            result = valor / parcela;    
+            System.out.println("Nome: "+ nome + "\n Valor da sua compra: " + valor + "\n Voce vai pagar em " + parcela + " parcela(s) (s/ juros) de: " + result );
+            }
+        }//main
+    }//class
+    
+   // Fim loja parcelamentos até.. sem juros /acima com juros
