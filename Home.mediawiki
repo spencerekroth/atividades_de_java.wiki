@@ -8,11 +8,11 @@ Pessoal vou postar aqui minhas resoluções de atividade java.
 espero que aproveitem!
  -- >>crio um novo projeto no ide Netbeans em java:
 
-//posto de gasolina com desconto na bomba
-/* des-construido po Spencer Ekroth spencer.mc.ekroth@gmail.com */
-package u2atv2exe4;
-import java.util.Scanner;
-public class U2atv2exe4 {
+    //posto de gasolina com desconto na bomba
+    /* des-construido po Spencer Ekroth spencer.mc.ekroth@gmail.com */
+    package u2atv2exe4;
+    import java.util.Scanner;
+    public class U2atv2exe4 {
     public static void main(String[] args) {
     float preco, litro, desconto, precofinal, total;
     char combo;
@@ -33,19 +33,19 @@ public class U2atv2exe4 {
         System.out.println("Digite a quantidade de litros: ");
     litro = entrada.nextFloat();
 
-switch(combo) {
+    switch(combo) {
     case 'A' : case 'a':
         if (litro <= 20){
             total = preco * litro;
             desconto = (3 * total) / 100; 
             precofinal = total - desconto;
-            System.out.println("Sua Opcao: " + combo + "\n Total:  R$" +total+ "\ncom desconto de 3% R$" + precofinal + "\n seu desconto foi de: R$" + desconto);
+            System.out.println("Sua Opcao: " + combo + "\n Total:  R$" +total+ "\ncom desconto de 3% R$" + precofinal     +   "\n seu desconto foi de: R$" + desconto);
                 }
                 else if(litro > 20){ 
                 total = (preco * litro);
                 desconto = (5 * total) / 100; 
                 precofinal = (total - desconto) ;
-                System.out.println( "Sua Opcao: " + combo +"\n Total: R$" + total + "\ncom desconto de 5% R$" + precofinal + "\n seu desconto foi de: R$" + desconto);
+                System.out.println( "Sua Opcao: " + combo +"\n Total: R$" + total + "\ncom desconto de 5% R$" +  precofinal + "\n seu desconto foi de: R$" + desconto);
                 }          
             break;
     case 'G' : case 'g'://para gasolina
@@ -62,17 +62,17 @@ switch(combo) {
                 System.out.println("Sua Opcao: " + combo +"\n Total: R$ " + total + "\ncom desconto de 6% R$" + precofinal + "\nseu desconto foi de: R$" + desconto);
                 }     
             break;
-        }//switch
-    } //main
-}//  class
+         }//switch
+       } //main
+     }//  class
 
-//fim posto de gasolina
+     //fim posto de gasolina
 
 // juros em parcelamento até 10 x em 3 sem juros
-package u2atv3exe1;
-import java.util.Scanner;
-/**  @author Spencer  */
-public class U2atv3exe1 {
+    package u2atv3exe1;
+    import java.util.Scanner;
+    /**  @author Spencer  */
+    public class U2atv3exe1 {
     public static void main(String[] args) {
         String nome;
         //int  valor, resultado, total, parcela, result;
@@ -85,9 +85,9 @@ public class U2atv3exe1 {
         valor = input.nextDouble();
         System.out.println("Escolha a opção de parcelamento (até 10x):");
         parcela = input.nextDouble();
-while (parcela != 1 && parcela >= 11/*se a parcela for diferente de 1 à 10 ele não aceita */){ 
+    while (parcela != 1 && parcela >= 11/*se a parcela for diferente de 1 à 10 ele não aceita */){ 
             System.out.println("DIGITE UMA OPÇÃO VALIDA ENTRE [1]para minimo e [10]para máximo");
-            System.out.println("Escolha a opção de parcelamento (até 10x):");//persiste no loop ate decidir entre 1 e 10
+            System.out.println("Escolha a opção de parcelamento (até 10x):");//persiste no loop ate decidir entre 1 e     10
         parcela = input.nextDouble();
             System.out.println("Seu parcelamento escolhido: " + parcela);
         }
@@ -102,42 +102,44 @@ while (parcela != 1 && parcela >= 11/*se a parcela for diferente de 1 à 10 ele 
             result = valor / parcela;    
             System.out.println("Nome: "+ nome + "\n Valor da sua compra: " + valor + "\n Voce vai pagar em " + parcela + " parcela(s) (s/ juros) de: " + result );
             }
-    }//main
-}//class
-// Fim loja parcelamentos até.. sem juros /acima com juros
- // vetores número máximo
-package atvextmaior;
-import java.util.Scanner;
-/** * * @author Spencer  */
-public class Atvextmaior {
+        }//main
+    }//class
+    
+   // Fim loja parcelamentos até.. sem juros /acima com juros
+
+// vetores número máximo
+    package atvextmaior;
+    import java.util.Scanner;
+    /** * * @author Spencer  */
+    public class Atvextmaior {
     public static void main(String[] args) {
         // TODO code application logic here
       int razao =1, qtde =1, max, max2 = 0, novo;
 
-Scanner entrada = new Scanner(System.in);
-System.out.print("Número máximo\n" );
-max = entrada.nextInt();
+    Scanner entrada = new Scanner(System.in);
+    System.out.print("Número máximo\n" );
+    max = entrada.nextInt();
 
-while(qtde<=max){
-System.out.print("Digite o " +qtde +"numero\n");
-novo = entrada.nextInt();
+    while(qtde<=max){
+    System.out.print("Digite o " +qtde +"numero\n");
+    novo = entrada.nextInt();
 
-if (novo>max2){
-max2=novo;
-}
-qtde+=razao;
-}
-System.out.printf("O número máximo é %d\n", max2);
-
-
+    if (novo>max2){
+    max2=novo;
     }
+    qtde+=razao;
+    }
+    System.out.printf("O número máximo é %d\n", max2);
+
+
+        }
     
-}
+    }
 
 // fim número máximo
 // vetores e mordem decrescente crescente impar par, etc...
-package vetor5;
-public class Vetor5 {
+    package vetor5;
+    public class Vetor5 {
     public static void main(String[] args) {
             int [] vetor = { 9, 5, 7, 2, 1};
             int aux = 0;
@@ -174,48 +176,49 @@ public class Vetor5 {
             {
         System.out.println("|********* ordem decrescente " + vetor[k] + " ******|"); }
         System.out.println("--------------------------------------");
+        }
     }
-}
 // vetores  impar e par
-package u2atvapvetores4;
-public class U2atvapvetores4 {
+    package u2atvapvetores4;
+    public class U2atvapvetores4 {
     public static void main(String[] args) {
         int numeros[] ={2, 5, 8, 9, 5, 3, 99, 55, 77, 7};  
         for (int i = 0; i < numeros.length; i++) {   
     if (numeros[i]%2!=0) {  
       	//o INDICE é impar
         System.out.println("Elemento ímpar : "+ numeros[i] );   
-}   
+    }   
     if(numeros[i]%2==0){
        	//o Elemento é par
        	System.out.println("Elemento par   : "+ numeros[i]);
-        }
-    }   
-} // main  
+            }
+        }   
+    } // main  
     public static boolean Par(int numeros) {   
     return (numeros % 2 == 0);   
     }         
-}//class
+    }//class
+
 // impar e par
-package u2atvapvetores4;
-public class U2atvapvetores4 {
+    package u2atvapvetores4;
+    public class U2atvapvetores4 {
     public static void main(String[] args) {
         int numeros[] ={2, 5, 8, 9, 5, 3, 99, 55, 77, 7};  
         for (int i = 0; i < numeros.length; i++) {   
     if (numeros[i]%2!=0) {  
       	//o INDICE é impar
         System.out.println("Elemento ímpar : "+ numeros[i] );   
-}   
+    }   
     if(numeros[i]%2==0){
        	//o Elemento é par
        	System.out.println("Elemento par   : "+ numeros[i]);
         }
     }   
-} // main  
+    } // main  
     public static boolean Par(int numeros) {   
     return (numeros % 2 == 0);   
     }         
-}//class
+    }//class
 
 // fim vetores
 
